@@ -1,0 +1,49 @@
+PRIVACY POLICY - Notion.so
+
+1. DATA COLLECTION
+We collect only:
+- Your email address
+- Your name (if provided)
+- Documents you create (encrypted at rest)
+- Basic usage stats (which features used, document counts)
+
+We DO NOT collect:
+- Location data
+- Browsing history outside our app
+- Device identifiers
+- Biometric data
+
+2. ENCRYPTION
+All documents are encrypted with AES-256 encryption both in transit (TLS) and at rest. Even our employees cannot read your documents.
+
+3. DATA SHARING
+We DO NOT share personal data with advertisers, data brokers, or third parties. We share information only with:
+- Cloud hosting provider (AWS) under data processing agreement
+- Payment processor (Stripe) for billing only
+- Analytics provider (Plausible Analytics - anonymized only)
+
+No data is shared for advertising or marketing purposes.
+
+4. YOUR DATA RIGHTS
+You may:
+- Export all your data as JSON/CSV anytime (free of charge)
+- Delete your account immediately—all data removed within 24 hours
+- Request a copy of all data we hold about you
+- Opt out of analytics (Plausible tracks page views only, not user IDs)
+
+5. DATA RETENTION
+- We delete data immediately when you delete your account
+- Automatic backups retained for 30 days then deleted
+- We do not archive or keep copies of deleted data
+
+6. SECURITY
+- SOC 2 Type II certified
+- Annual third-party security audits
+- Breach notification within 48 hours
+- No data has ever been breached
+
+7. POLICY CHANGES
+We may update this policy. We notify users via email with 30 days notice. If you disagree with changes, you may delete your account and we'll return all your data in the format you choose.
+
+8. JURISDICTION
+Governed by EU law (GDPR). Disputes resolved through mediation first, then courts (NOT arbitration). You have full right to sue.

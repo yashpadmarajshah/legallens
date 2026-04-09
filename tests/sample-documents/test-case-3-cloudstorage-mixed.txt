@@ -1,0 +1,32 @@
+PRIVACY POLICY - CloudStorage Pro
+
+1. COLLECTION
+We collect:
+- Account info (name, email, phone)
+- Files you upload (encrypted at rest)
+- IP address, browser type, device info
+- Dates and times of usage
+
+2. ANALYTICS
+We use Google Analytics to understand how users interact with our service. Google receives your IP address and user ID.
+
+3. SUPPORT
+Shared with Zendesk customer support platform for responding to inquiries. Conversations stored for 1 year then deleted.
+
+4. BILLING
+Payment processor (Stripe) handles billing. Your credit card is NOT stored by us.
+
+5. AUTO-RENEWAL
+If you have a subscription, it auto-renews monthly. You can cancel anytime in Account Settings. We send reminder emails 7 days before renewal.
+
+6. DELETION
+You can delete files anytime. Account deletion takes 30 days to process. During deletion window, account can be restored by logging in (then must delete again).
+
+7. DATA RETENTION
+Files deleted immediately upon deletion request. Account metadata kept for 6 months for "business analytics and fraud prevention."
+
+8. THIRD PARTIES
+We may share information with "business partners" as needed to operate the service.
+
+9. POLICY CHANGES
+We may update policy anytime. Updates take effect after 14 days from email notice. Opt-in to accept new terms required for continued use.

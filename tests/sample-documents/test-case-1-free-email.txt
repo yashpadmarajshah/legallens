@@ -1,0 +1,36 @@
+TERMS OF SERVICE & PRIVACY POLICY - FreeEmail.io
+
+1. DATA COLLECTION
+We collect and analyze your email content, including attachments, to:
+- Deliver personalized advertisements
+- Build behavioral profiles
+- Train our machine learning models
+- Share with our advertising partners
+
+Email scanning is automatic and cannot be disabled.
+
+2. DATA SHARING
+We share user information with:
+- Google Ads, Facebook Ads, Amazon Advertising (audience targeting)
+- Data brokers including Acxiom, Experian, Epsilon
+- Third-party analytics and attribution partners
+
+Your data may be re-shared by these partners according to their policies.
+
+3. ADVERTISING
+Email content is used to determine what ads you see. We may share inference categories (inferred age, gender, interests, location) with 50+ advertising networks.
+
+4. ACCOUNT DELETION
+You may request account deletion. Your account will be deactivated immediately but emails will be archived and searchable by FreeEmail staff for 7 years for "legal compliance and fraud prevention."
+
+5. BINDING ARBITRATION
+ANY DISPUTE SHALL BE RESOLVED THROUGH BINDING ARBITRATION, NOT IN COURT. You waive your right to sue, class actions, and jury trials. This applies to all claims including privacy violations and data breaches.
+
+6. CONTENT OWNERSHIP
+All emails, contacts, and attachments become the property of FreeEmail once uploaded. We may use your content (including attachments) for any purpose including training AI models and selling to third parties.
+
+7. UNILATERAL CHANGES
+We may change these terms at any time with 7 days email notice. Your continued use constitutes acceptance. No other remedies available.
+
+8. NO WARRANTY
+FreeEmail provides the service "as-is" without any warranty. We are not liable for any data breaches, unauthorized access, or disclosure.
